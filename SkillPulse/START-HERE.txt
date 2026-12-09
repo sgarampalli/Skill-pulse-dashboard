@@ -1,0 +1,12 @@
+SkillPulse LMIS pilot
+
+Extract all files. In a terminal, open the extracted SkillPulse folder.
+With Python 3 installed, run this command:
+
+  python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+
+On Windows you can use py -3 in place of python3.
+Open http://127.0.0.1:8000 in your browser. Press Ctrl+C to stop.
+
+The bundled dashboard works with the supplied synthetic pilot data.
+See README.md for the data format and instructions for rebuilding forecasts.
